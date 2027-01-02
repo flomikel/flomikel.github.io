@@ -1,0 +1,10 @@
+Lower Resolution has been updated with 249 new characters:
+- Western European accents (Latin-1): French, Spanish, German, Portuguese, Italian, Nordic and more (À É Î Õ Ü Ñ Ç ß Æ Ø)
+- Central European accents (Latin Extended-A): Polish, Czech, Hungarian, Croatian, Turkish and more (Ą Č Ę Ł Ń Ő Ř Ş Ž Œ)
+- Lowercase versions of all of the above
+- Currency and symbols: ¢ © ® ™ ° ± × ÷ § ¶
+- Punctuation: ¡ ¿ « » “ ” ‘ ’ – — …
+
+Donate $25-$55 for personal use!
+
+Contact FOR ANY Commercial Use / Licensing!

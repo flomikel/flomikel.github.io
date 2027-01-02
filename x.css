@@ -1,0 +1,95 @@
+@keyframes title {
+    from {
+        color: ivory;
+    }
+    to {
+        color: aliceblue;
+    }
+}
+
+body { 
+    background-color: #2f2e66; 
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+}
+table, tr, td, th { 
+    border: 2px #4f4eBB solid;
+    border-collapse: collapse;
+}
+th, td {
+    width: 300px;
+    vertical-align: middle;
+    padding: 5px;
+    font-size: 16px;
+}
+th { font-size: 24px; }
+a {
+    text-decoration: underline;
+    color: #9988AA;
+}
+a:hover {
+    text-decoration: underline double;
+    color: #CC88CC;
+}
+a:active {
+    text-decoration: underline wavy;
+    color: #DD88DD;
+    font-weight: bolder;
+}
+a:visited {
+    text-decoration: none;
+    color: #776699;
+}
+
+.head {
+    position: fixed;
+    left:0px;
+    top:0px;
+    height:50px;
+    width:100%;
+    overflow: hidden;
+    background-color: #0f0e17;
+}
+.head a {
+    float: left;
+    color: #5f5eEE;
+    text-align: center;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 20px;
+}
+.head a:hover {
+    background-color: #5f5eEE;
+    color: #0f0e17;
+}
+div.textings {
+    text-align: center;
+}
+div.tablet {
+    text-align: center;
+    width: 60%;
+    padding: 0px 20%;
+}
+.miki { 
+    color: aliceblue;
+    transition: color 1s
+}
+.lucy { 
+    color: aliceblue;
+    transition: color 1s
+}
+.noka { 
+    color: aliceblue;
+    transition: color 1s
+}
+.miki:hover { color: #0080FF; }
+.lucy:hover { color: crimson; }
+.noka:hover { color: blue; }
+#title {
+    animation: title 2s 0s both infinite alternate;
+    text-shadow: 0px 0px 8px #FFFFFF;
+}
+#subtitle {
+    color: #FFFFFF;
+    text-decoration: wavy;
+}
